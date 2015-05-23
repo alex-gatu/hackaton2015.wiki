@@ -20,7 +20,7 @@ _**Project dependencies:**_ Java 8, Groovy. You need these two installed and pro
 Running the project: running Main will start both the HttpServer and SmtpServer
 
 ### Developed features:
-1. **AWESOME **Configurable UI that allows you to add the rules used by the server. UI is accessible at **_http://localhost:65190/index.dsp_**
+1. **AWESOME** Configurable UI that allows you to add the rules used by the server. UI is accessible at **_http://localhost:65190/index.dsp_**
 2. New rule definition includes: 
   * protocol (HTTP, AMQP...)
   * label
