@@ -1,4 +1,4 @@
-# Welcome to the hackaton2015 wiki!'
+# Welcome to the hackaton2015 wiki!
 
 ## Intro
 
